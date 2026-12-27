@@ -3,59 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Sim Nizza | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- 1. Header / Navigation Bar -->
     <header>
-        <div class="logo">My Portfolio</div>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="nav-inner">
+            <a href="index.html" class="logo">Sim Nizza</a>
+            <nav aria-label="Primary">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <!-- 2. Hero Section -->
-    <section id="home" class="hero">
-        <h1>Hi, I'm Sim Nizza</h1>
-        <p>Welcome to my web page portfolio assignment.</p>
-        <button>Contact Me</button>
-    </section>
+    <main>
+        <section class="hero">
+            <div class="hero-badge">Computer Science • Web & Full-Stack</div>
+            <h1>Hi, I'm <span class="gradient-text">Sim Nizza</span></h1>
+            <p>
+                Third-year Computer Science student focused on clean UI engineering, responsive web apps,
+                and practical full-stack development.
+            </p>
+            <div class="actions">
+                <a href="projects.html" class="btn-primary">Explore Projects</a>
+                <a href="contact.html" class="btn-secondary">Contact Me</a>
+            </div>
+        </section>
 
-    <!-- 3. About Me Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>This is where you will write a summary about yourself later.</p>
-    </section>
+        <div class="section-heading">
+            <h2>Featured Work</h2>
+            <a href="projects.html">All projects →</a>
+        </div>
 
-    <!-- 4. Skills Section -->
-    <section id="skills">
-        <h2>My Skills</h2>
-        <p>HTML, CSS, JavaScript</p>
-    </section>
+        <div class="grid-2">
+            <article class="card project-card">
+                <h3>EnglishMaster</h3>
+                <p>Interactive English learning platform with CEFR level filters, randomized quizzes, and user accounts.</p>
+                <div class="tags">
+                    <span>Django</span>
+                    <span>Tailwind CSS</span>
+                </div>
+            </article>
 
-    <!-- 5. Projects Section -->
-    <section id="projects">
-        <h2>My Projects</h2>
-        <p>My project cards will be displayed here.</p>
-    </section>
+            <article class="card project-card">
+                <h3>Online Food Ordering</h3>
+                <p>Responsive storefront featuring category filters, cart quantity controls, checkout, and order history.</p>
+                <div class="tags">
+                    <span>React</span>
+                    <span>Vite</span>
+                </div>
+            </article>
+        </div>
+    </main>
 
-    <!-- 6. Contact Section -->
-    <div class="social-links">
-    <a href="https://www.facebook.com/share/186ThrhufN/?mibextid=wwXIfr" target="_blank" class="facebook-btn">Connect on Facebook</a>
-</div>
-
-    <!-- 7. Footer -->
     <footer>
-        <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+        <div class="footer-inner">
+            <p>&copy; 2026 Sim Nizza. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
     </footer>
-
 </body>
 </html>
